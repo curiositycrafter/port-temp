@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /creative.html
+
+Sitemap: https://curiositycrafter.github.io/port-temp/sitemap.xml

@@ -1,0 +1,15 @@
+{
+  "name": "Vignesh Vijaya Anandan",
+  "short_name": "VVA",
+  "description": "Portfolio of Vignesh Vijaya Anandan, AI engineer in Coimbatore.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08080a",
+  "theme_color": "#08080a",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
