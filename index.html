@@ -2114,7 +2114,7 @@
     <section id="canvas"
         class="creative-only h-screen w-full flex flex-col justify-center items-center relative overflow-hidden">
         <div class="text-center mb-2 reveal-on-scroll z-20 relative pt-10">
-            <span class="text-sm font-mono text-accent tracking-widest uppercase">Photography</span>
+            <span class="text-sm font-mono text-accent tracking-widest uppercase">Moodboard</span>
             <h2 class="text-5xl font-display font-bold mt-2">Visual Archives</h2>
         </div>
 
@@ -2669,13 +2669,13 @@
             if (!photoBox) return; // Guard for mobile where canvas might be hidden
 
             const photos = [
-                { url: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?q=80&w=500", caption: "Tokyo Nights" },
-                { url: "https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=500", caption: "Algorithm" },
-                { url: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=500", caption: "Speed" },
-                { url: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=500", caption: "Retro Tech" },
-                { url: "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=500", caption: "Neon Dreams" },
-                { url: "https://images.unsplash.com/photo-1511447333015-45b65e60f6d5?q=80&w=500", caption: "Analog" },
-                { url: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=500", caption: "Matrix" }
+                { url: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?q=80&w=500", caption: "Tokyo Nights · Unsplash" },
+                { url: "https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=500", caption: "Algorithm · Unsplash" },
+                { url: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=500", caption: "Speed · Unsplash" },
+                { url: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=500", caption: "Retro Tech · Unsplash" },
+                { url: "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=500", caption: "Neon Dreams · Unsplash" },
+                { url: "https://images.unsplash.com/photo-1511447333015-45b65e60f6d5?q=80&w=500", caption: "Analog · Unsplash" },
+                { url: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=500", caption: "Matrix · Unsplash" }
             ];
 
             photos.forEach((photo) => {
@@ -2906,8 +2906,8 @@
 
         // Player Logic
         const songs = [
-            { title: "Neon Lights", artist: "Synthwave Boy", path: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3", cover: "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=300", color: "#6366f1" },
-            { title: "Midnight", artist: "Lofi Girl", path: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3", cover: "https://images.unsplash.com/photo-1493225255756-d9584f8606e9?q=80&w=300", color: "#f43f5e" }
+            { title: "SoundHelix Song 1", artist: "Demo track: SoundHelix", path: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3", cover: "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=300", color: "#6366f1" },
+            { title: "SoundHelix Song 2", artist: "Demo track: SoundHelix", path: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3", cover: "https://images.unsplash.com/photo-1493225255756-d9584f8606e9?q=80&w=300", color: "#f43f5e" }
         ];
         let songIndex = 0, isPlaying = false; const audio = new Audio();
 
