@@ -1611,6 +1611,7 @@
             font-size: 1.2rem;
         }
     </style>
+    <script>const PAGE_TITLE = document.title;</script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -2517,14 +2518,14 @@
 
                         if (document.body.classList.contains('creative-mode')) {
                             icon.className = 'fas fa-bolt text-white';
-                            document.title = "Vikki | Creative";
+                            document.title = PAGE_TITLE;
                             if (resumeBtn) resumeBtn.innerHTML = '<i class="fas fa-download mr-2"></i>Download Cool Resume';
                             eduTitle.innerText = "Proof I Learn";
                             expTitle.innerText = "Proof I Work";
                             typeWriterEffect();
                         } else {
                             icon.className = 'fas fa-palette text-gray-800 dark:text-gray-200';
-                            document.title = "Vikki | Engineer";
+                            document.title = PAGE_TITLE;
                             if (resumeBtn) resumeBtn.innerHTML = '<i class="fas fa-download mr-2"></i>Download Resume';
                             eduTitle.innerText = "Education";
                             expTitle.innerText = "Experience";
