@@ -4,402 +4,192 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Vignesh Vijaya Anandan · AI Engineer</title>
-  <meta name="description" content="Vignesh Vijaya Anandan is an AI engineer in Coimbatore, India. He fine-tunes and serves open LLMs (Qwen, vLLM, RunPod), researches multimodal emotion-aware AI, and builds web products and AI assistants for businesses.">
+  <meta name="description" content="Vignesh Vijaya Anandan is an AI engineer in Coimbatore, India, fine-tuning and serving small language models (Qwen, vLLM, RunPod) and multimodal emotion-aware AI research.">
   <meta name="author" content="Vignesh Vijaya Anandan">
-  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://curiositycrafter.github.io/port-temp/">
-  <meta name="theme-color" content="#08080a" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
-
-  <!-- Open Graph / Twitter -->
+  <meta name="theme-color" content="#09090b">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Vignesh Vijaya Anandan">
   <meta property="og:title" content="Vignesh Vijaya Anandan · AI Engineer">
-  <meta property="og:description" content="LLM fine-tuning and serving, multimodal AI research, and products people use.">
+  <meta property="og:description" content="Small language models, multimodal AI research, and apps people use.">
   <meta property="og:url" content="https://curiositycrafter.github.io/port-temp/">
   <meta property="og:image" content="https://curiositycrafter.github.io/port-temp/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Vignesh Vijaya Anandan, AI Engineer">
   <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Vignesh Vijaya Anandan · AI Engineer">
-  <meta name="twitter:description" content="LLM fine-tuning and serving, multimodal AI research, and products people use.">
   <meta name="twitter:image" content="https://curiositycrafter.github.io/port-temp/assets/img/og-image.png">
-
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="sitemap" type="application/xml" href="sitemap.xml">
-
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Vignesh Vijaya Anandan",
-    "alternateName": ["Vignesh V", "Vikki"],
-    "url": "https://curiositycrafter.github.io/port-temp/",
-    "image": "https://curiositycrafter.github.io/port-temp/assets/img/og-image.png",
-    "jobTitle": "AI Engineer",
-    "address": {"@type": "PostalAddress", "addressLocality": "Coimbatore", "addressRegion": "Tamil Nadu", "addressCountry": "IN"},
-    "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Sri Ramakrishna Institute of Technology"}],
-    "knowsAbout": ["Large Language Models", "Supervised Fine-Tuning", "vLLM", "Qwen", "Multimodal Emotion Recognition", "Web Development", "Unity VR"],
-    "sameAs": ["https://www.linkedin.com/in/vigneshvijayaanandan", "https://github.com/curiositycrafter"]
-  }
+  {"@context":"https://schema.org","@type":"Person","name":"Vignesh Vijaya Anandan","alternateName":["Vignesh V","Vikki"],
+   "url":"https://curiositycrafter.github.io/port-temp/","jobTitle":"AI Engineer",
+   "address":{"@type":"PostalAddress","addressLocality":"Coimbatore","addressRegion":"Tamil Nadu","addressCountry":"IN"},
+   "alumniOf":[{"@type":"CollegeOrUniversity","name":"Sri Ramakrishna Institute of Technology"}],
+   "knowsAbout":["Small Language Models","Supervised Fine-Tuning","vLLM","Qwen","Multimodal Emotion Recognition"],
+   "sameAs":["https://www.linkedin.com/in/vigneshvijayaanandan","https://github.com/curiositycrafter"]}
   </script>
-
-  <!-- Set theme before paint: saved choice, else system preference -->
   <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem('theme'); } catch (e) {}
-      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', t);
-      document.documentElement.classList.add('js');
-    })();
+    (function () { var t = null; try { t = localStorage.getItem('theme'); } catch (e) {}
+      document.documentElement.setAttribute('data-theme', t || 'dark');
+      document.documentElement.classList.add('js'); })();
   </script>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/theme-toggle.css">
   <link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <canvas class="field" aria-hidden="true"></canvas>
 
-  <!-- Loader -->
-  <div class="loader" aria-hidden="true">
-    <div class="loader__inner">
-      <span class="loader__name">Vignesh Vijaya Anandan</span>
-      <span class="loader__count">0</span>
-    </div>
-  </div>
-
-  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
-
-  <!-- Header -->
   <header class="nav">
-    <a href="#top" class="nav__logo" aria-label="Vignesh Vijaya Anandan, back to top">VVA<span>.</span></a>
+    <a href="#top" class="nav__logo" aria-label="Back to top">vva<span class="caret"></span></a>
     <nav aria-label="Primary">
       <ul class="nav__links">
-        <li><a href="#work" class="u-link">Work</a></li>
-        <li><a href="#research" class="u-link">Research</a></li>
-        <li><a href="#experience" class="u-link">Experience</a></li>
-        <li><a href="#services" class="u-link">Services</a></li>
-        <li><a href="#contact" class="u-link">Contact</a></li>
+        <li><a href="#work">work</a></li>
+        <li><a href="#research">research</a></li>
+        <li><a href="#experience">experience</a></li>
+        <li><a href="#contact">contact</a></li>
       </ul>
     </nav>
-    <div class="nav__right">
-      <label class="theme-switch" title="Toggle light / dark">
-        <span class="sr-only">Toggle dark mode</span>
-        <input class="theme-switch__checkbox" type="checkbox" id="themeToggle">
-        <div class="theme-switch__container">
-          <div class="theme-switch__clouds"></div>
-          <div class="theme-switch__stars-container">
-            <svg fill="none" viewBox="0 0 144 55" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M135.831 3.00688C135.055 3.85027 134.111 4.29946 133 4.35447C134.111 4.40947 135.055 4.85867 135.831 5.71123C136.607 6.55462 136.996 7.56303 136.996 8.72727C136.996 7.95722 137.172 7.25134 137.525 6.59129C137.886 5.93124 138.372 5.39954 138.98 5.00535C139.598 4.60199 140.268 4.39114 141 4.35447C139.88 4.2903 138.936 3.85027 138.16 3.00688C137.384 2.16348 136.996 1.16425 136.996 0C136.996 1.16425 136.607 2.16348 135.831 3.00688ZM31 23.3545C32.1114 23.2995 33.0551 22.8503 33.8313 22.0069C34.6075 21.1635 34.9956 20.1642 34.9956 19C34.9956 20.1642 35.3837 21.1635 36.1599 22.0069C36.9361 22.8503 37.8798 23.2903 39 23.3545C38.2679 23.3911 37.5976 23.602 36.9802 24.0053C36.3716 24.3995 35.8864 24.9312 35.5248 25.5913C35.172 26.2513 34.9956 26.9572 34.9956 27.7273C34.9956 26.563 34.6075 25.5546 33.8313 24.7112C33.0551 23.8587 32.1114 23.4095 31 23.3545ZM0 36.3545C1.11136 36.2995 2.05513 35.8503 2.83131 35.0069C3.6075 34.1635 3.99559 33.1642 3.99559 32C3.99559 33.1642 4.38368 34.1635 5.15987 35.0069C5.93605 35.8503 6.87982 36.2903 8 36.3545C7.26792 36.3911 6.59757 36.602 5.98015 37.0053C5.37155 37.3995 4.88644 37.9312 4.52481 38.5913C4.172 39.2513 3.99559 39.9572 3.99559 40.7273C3.99559 39.563 3.6075 38.5546 2.83131 37.7112C2.05513 36.8587 1.11136 36.4095 0 36.3545ZM56.8313 24.0069C56.0551 24.8503 55.1114 25.2995 54 25.3545C55.1114 25.4095 56.0551 25.8587 56.8313 26.7112C57.6075 27.5546 57.9956 28.563 57.9956 29.7273C57.9956 28.9572 58.172 28.2513 58.5248 27.5913C58.8864 26.9312 59.3716 26.3995 59.9802 26.0053C60.5976 25.602 61.2679 25.3911 62 25.3545C60.8798 25.2903 59.9361 24.8503 59.1599 24.0069C58.3837 23.1635 57.9956 22.1642 57.9956 21C57.9956 22.1642 57.6075 23.1635 56.8313 24.0069ZM81 25.3545C82.1114 25.2995 83.0551 24.8503 83.8313 24.0069C84.6075 23.1635 84.9956 22.1642 84.9956 21C84.9956 22.1642 85.3837 23.1635 86.1599 24.0069C86.9361 24.8503 87.8798 25.2903 89 25.3545C88.2679 25.3911 87.5976 25.602 86.9802 26.0053C86.3716 26.3995 85.8864 26.9312 85.5248 27.5913C85.172 28.2513 84.9956 28.9572 84.9956 29.7273C84.9956 28.563 84.6075 27.5546 83.8313 26.7112C83.0551 25.8587 82.1114 25.4095 81 25.3545ZM136 36.3545C137.111 36.2995 138.055 35.8503 138.831 35.0069C139.607 34.1635 139.996 33.1642 139.996 32C139.996 33.1642 140.384 34.1635 141.16 35.0069C141.936 35.8503 142.88 36.2903 144 36.3545C143.268 36.3911 142.598 36.602 141.98 37.0053C141.372 37.3995 140.886 37.9312 140.525 38.5913C140.172 39.2513 139.996 39.9572 139.996 40.7273C139.996 39.563 139.607 38.5546 138.831 37.7112C138.055 36.8587 137.111 36.4095 136 36.3545ZM101.831 49.0069C101.055 49.8503 100.111 50.2995 99 50.3545C100.111 50.4095 101.055 50.8587 101.831 51.7112C102.607 52.5546 102.996 53.563 102.996 54.7273C102.996 53.9572 103.172 53.2513 103.525 52.5913C103.886 51.9312 104.372 51.3995 104.98 51.0053C105.598 50.602 106.268 50.3911 107 50.3545C105.88 50.2903 104.936 49.8503 104.16 49.0069C103.384 48.1635 102.996 47.1642 102.996 46C102.996 47.1642 102.607 48.1635 101.831 49.0069Z"/></svg>
-          </div>
-          <div class="theme-switch__circle-container">
-            <div class="theme-switch__sun-moon-container">
-              <div class="theme-switch__moon">
-                <div class="theme-switch__spot"></div><div class="theme-switch__spot"></div><div class="theme-switch__spot"></div>
-              </div>
-            </div>
-          </div>
+    <label class="theme-switch" title="Light / dark">
+      <span class="sr-only">Toggle dark mode</span>
+      <input class="theme-switch__checkbox" type="checkbox" id="themeToggle">
+      <div class="theme-switch__container">
+        <div class="theme-switch__clouds"></div>
+        <div class="theme-switch__stars-container">
+          <svg fill="none" viewBox="0 0 144 55" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M135.831 3.00688C135.055 3.85027 134.111 4.29946 133 4.35447C134.111 4.40947 135.055 4.85867 135.831 5.71123C136.607 6.55462 136.996 7.56303 136.996 8.72727C136.996 7.95722 137.172 7.25134 137.525 6.59129C137.886 5.93124 138.372 5.39954 138.98 5.00535C139.598 4.60199 140.268 4.39114 141 4.35447C139.88 4.2903 138.936 3.85027 138.16 3.00688C137.384 2.16348 136.996 1.16425 136.996 0C136.996 1.16425 136.607 2.16348 135.831 3.00688ZM31 23.3545C32.1114 23.2995 33.0551 22.8503 33.8313 22.0069C34.6075 21.1635 34.9956 20.1642 34.9956 19C34.9956 20.1642 35.3837 21.1635 36.1599 22.0069C36.9361 22.8503 37.8798 23.2903 39 23.3545C38.2679 23.3911 37.5976 23.602 36.9802 24.0053C36.3716 24.3995 35.8864 24.9312 35.5248 25.5913C35.172 26.2513 34.9956 26.9572 34.9956 27.7273C34.9956 26.563 34.6075 25.5546 33.8313 24.7112C33.0551 23.8587 32.1114 23.4095 31 23.3545ZM0 36.3545C1.11136 36.2995 2.05513 35.8503 2.83131 35.0069C3.6075 34.1635 3.99559 33.1642 3.99559 32C3.99559 33.1642 4.38368 34.1635 5.15987 35.0069C5.93605 35.8503 6.87982 36.2903 8 36.3545C7.26792 36.3911 6.59757 36.602 5.98015 37.0053C5.37155 37.3995 4.88644 37.9312 4.52481 38.5913C4.172 39.2513 3.99559 39.9572 3.99559 40.7273C3.99559 39.563 3.6075 38.5546 2.83131 37.7112C2.05513 36.8587 1.11136 36.4095 0 36.3545ZM56.8313 24.0069C56.0551 24.8503 55.1114 25.2995 54 25.3545C55.1114 25.4095 56.0551 25.8587 56.8313 26.7112C57.6075 27.5546 57.9956 28.563 57.9956 29.7273C57.9956 28.9572 58.172 28.2513 58.5248 27.5913C58.8864 26.9312 59.3716 26.3995 59.9802 26.0053C60.5976 25.602 61.2679 25.3911 62 25.3545C60.8798 25.2903 59.9361 24.8503 59.1599 24.0069C58.3837 23.1635 57.9956 22.1642 57.9956 21C57.9956 22.1642 57.6075 23.1635 56.8313 24.0069ZM81 25.3545C82.1114 25.2995 83.0551 24.8503 83.8313 24.0069C84.6075 23.1635 84.9956 22.1642 84.9956 21C84.9956 22.1642 85.3837 23.1635 86.1599 24.0069C86.9361 24.8503 87.8798 25.2903 89 25.3545C88.2679 25.3911 87.5976 25.602 86.9802 26.0053C86.3716 26.3995 85.8864 26.9312 85.5248 27.5913C85.172 28.2513 84.9956 28.9572 84.9956 29.7273C84.9956 28.563 84.6075 27.5546 83.8313 26.7112C83.0551 25.8587 82.1114 25.4095 81 25.3545ZM136 36.3545C137.111 36.2995 138.055 35.8503 138.831 35.0069C139.607 34.1635 139.996 33.1642 139.996 32C139.996 33.1642 140.384 34.1635 141.16 35.0069C141.936 35.8503 142.88 36.2903 144 36.3545C143.268 36.3911 142.598 36.602 141.98 37.0053C141.372 37.3995 140.886 37.9312 140.525 38.5913C140.172 39.2513 139.996 39.9572 139.996 40.7273C139.996 39.563 139.607 38.5546 138.831 37.7112C138.055 36.8587 137.111 36.4095 136 36.3545ZM101.831 49.0069C101.055 49.8503 100.111 50.2995 99 50.3545C100.111 50.4095 101.055 50.8587 101.831 51.7112C102.607 52.5546 102.996 53.563 102.996 54.7273C102.996 53.9572 103.172 53.2513 103.525 52.5913C103.886 51.9312 104.372 51.3995 104.98 51.0053C105.598 50.602 106.268 50.3911 107 50.3545C105.88 50.2903 104.936 49.8503 104.16 49.0069C103.384 48.1635 102.996 47.1642 102.996 46C102.996 47.1642 102.607 48.1635 101.831 49.0069Z"/></svg>
         </div>
-      </label>
-      <a href="#contact" class="btn btn--small magnetic"><span class="btn__fill"></span><span class="btn__label">Let's talk</span></a>
-    </div>
+        <div class="theme-switch__circle-container"><div class="theme-switch__sun-moon-container"><div class="theme-switch__moon"><div class="theme-switch__spot"></div><div class="theme-switch__spot"></div><div class="theme-switch__spot"></div></div></div></div>
+      </div>
+    </label>
   </header>
 
   <main id="main">
-    <!-- Hero -->
+    <!-- HERO -->
     <section class="hero" id="top">
-      <canvas class="hero__canvas" aria-hidden="true"></canvas>
-      <div class="hero__glow" aria-hidden="true"></div>
-      <div class="container hero__content">
-        <p class="eyebrow hero__eyebrow"><span class="dot"></span>AI Engineer · Coimbatore · Open to freelance work</p>
-        <h1 class="hero__title">
-          <span class="line"><span class="line__inner">Vignesh</span></span>
-          <span class="line"><span class="line__inner"><em>Vijaya</em> Anandan</span></span>
-        </h1>
-        <div class="hero__bottom">
-          <p class="hero__lede">I train and run LLMs by day, and build small useful apps whenever I get the time.</p>
-          <div class="hero__ctas">
-            <a href="#work" class="btn magnetic"><span class="btn__fill"></span><span class="btn__label">See my work</span></a>
-            <a href="https://drive.google.com/file/d/1t4P6RNxN4cz7NKTBqEjPh11JtpCgZwnG/view" target="_blank" rel="noopener noreferrer" class="btn btn--ghost magnetic"><span class="btn__fill"></span><span class="btn__label">Résumé ↗</span></a>
-          </div>
+      <div class="meta">
+        <span>Portfolio ©2026</span>
+        <span>Coimbatore · 11.01°N 76.96°E</span>
+        <span><span id="clock">--:--</span> IST</span>
+        <span class="pill"><span class="pulse"></span>currently: building with SLMs</span>
+      </div>
+      <h1 class="hero__name"><span class="mask"><span>Vignesh Vijaya</span></span> <span class="mask"><span class="muted">Anandan</span></span></h1>
+      <div class="hero__foot">
+        <p class="stream" data-stream>
+          <span data-t>I'm Vikki, an</span> <b data-t>AI engineer</b> <span data-t>who</span> <b data-t>fine-tunes and runs small language models</b><span data-t>,</span>
+          <span data-t>wrote a paper on</span> <b data-t>emotion-aware AI</b><span data-t>,</span>
+          <span data-t>and builds small apps people actually use.</span>
+        </p>
+        <div class="readout" aria-hidden="true">
+          <span>model: <b>vikki-v1</b></span>
+          <span>tokens/s: <b id="tps">0</b></span>
+          <span>status: <b id="status">generating</b></span>
         </div>
       </div>
-      <a href="#about" class="hero__scroll" aria-label="Scroll to about"><span></span></a>
     </section>
 
-    <!-- Stack marquee -->
-    <div class="marquee" aria-label="Tools I use">
-      <div class="marquee__track">
-        <span>Python</span><span>vLLM</span><span>Qwen</span><span>SFT</span><span>RunPod</span><span>LangChain</span><span>DistilBERT</span><span>JavaScript</span><span>PostgreSQL</span><span>Unity</span>
-        <span aria-hidden="true">Python</span><span aria-hidden="true">vLLM</span><span aria-hidden="true">Qwen</span><span aria-hidden="true">SFT</span><span aria-hidden="true">RunPod</span><span aria-hidden="true">LangChain</span><span aria-hidden="true">DistilBERT</span><span aria-hidden="true">JavaScript</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Unity</span>
-      </div>
-    </div>
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="head"><span class="idx">01</span><h2>Selected work</h2><span class="hint">hover a row</span></div>
+      <ol class="work">
+        <li class="row" data-cover="ai">
+          <a href="https://github.com/curiositycrafter/fyp2" target="_blank" rel="noopener noreferrer">
+            <span class="row__n">01</span><span class="row__t">Emotion-Aware AI</span>
+            <span class="row__d">Reads your voice, words and face, then replies to match. Published paper.</span>
+            <span class="row__k">Research · 2026</span><span class="row__go">↗</span>
+          </a>
+        </li>
+        <li class="row" data-cover="track8">
+          <a href="https://github.com/curiositycrafter/Track8" target="_blank" rel="noopener noreferrer">
+            <span class="row__n">02</span><span class="row__t">Track8</span>
+            <span class="row__d">Shows how much of your 8-hour day you actually worked. Offline PWA with sync and reminders.</span>
+            <span class="row__k">Web app · 2026</span><span class="row__go">↗</span>
+          </a>
+        </li>
+        <li class="row" data-cover="spendo">
+          <a href="https://spendo.aathi.online" target="_blank" rel="noopener noreferrer">
+            <span class="row__n">03</span><span class="row__t">Spendo</span>
+            <span class="row__d">Type "200 auto, 150 lunch" and it's logged. Web + Android, built with Aathishwar V.</span>
+            <span class="row__k">Product · 2026</span><span class="row__go">↗</span>
+          </a>
+        </li>
+        <li class="row" data-cover="vr">
+          <div class="row__inner">
+            <span class="row__n">04</span><span class="row__t">VR Puzzles</span>
+            <span class="row__d">VR puzzle game for autistic kids, made with IEEE EMBS at IIT Kharagpur.</span>
+            <span class="row__k">Unity · 2025</span><span class="row__go">·</span>
+          </div>
+        </li>
+      </ol>
+      <p class="small">Older: temple website (PHP, 2024) · Dino Dash (Java, 2023) · Ultracane (school). More of my own work is in progress.</p>
+    </section>
 
-    <!-- About -->
-    <section class="section about" id="about">
-      <div class="container about__grid">
-        <p class="eyebrow">(01) About</p>
+    <!-- RESEARCH -->
+    <section class="section" id="research">
+      <div class="head"><span class="idx">02</span><h2>Research</h2></div>
+      <div class="research">
         <div>
-          <h2 class="statement split">Hey, I'm Vikki. I like building things that feel a little <em>impossible</em> at first. That's usually how I know they're worth doing.</h2>
-          <div class="about__cols">
-            <p class="reveal">Right now I'm an AI/ML intern. Most of my days go into fine-tuning Qwen models and getting them to run fast with vLLM on RunPod GPUs. That means a lot of waiting on training runs and a lot of reading logs.</p>
-            <p class="reveal">In college I built an AI that tries to work out how you're feeling from your voice, your words and your face. It became my first paper. I've also made a VR game for autistic kids, a temple website, and more half-finished side projects than I'd like to admit.</p>
-          </div>
-          <dl class="stats">
-            <div class="stat reveal"><dt>Papers</dt><dd>1 published</dd></div>
-            <div class="stat reveal"><dt>Apps live</dt><dd>2</dd></div>
-            <div class="stat reveal"><dt>I speak</dt><dd>EN · TA · ML · HI</dd></div>
-          </dl>
+          <h3 class="paper">A Real-Time Multimodal Emotion-Aware Conversational AI System with Confidence-Weighted Fusion and Temporal Emotion Tracking</h3>
+          <p class="authors"><b>Vignesh V</b>, Sanjay K J, Senthilkumar A, Jeevitha R · SRIT, Coimbatore</p>
+          <p class="body">One signal on its own gets it wrong a lot. A noisy room confuses the voice model, a one-word reply confuses the text model, bad lighting confuses the face model. So the system runs all three and trusts whichever is most confident right now. It also remembers the last few turns, so one odd reading doesn't flip the mood, and the result shapes how the LLM replies.</p>
+          <a class="link" href="https://github.com/curiositycrafter/fyp2" target="_blank" rel="noopener noreferrer">view code ↗</a>
+        </div>
+        <div class="demo" aria-label="Interactive demo of confidence-weighted fusion">
+          <p class="demo__title">try it: how confident is each model?</p>
+          <label class="slider"><span>voice <i>says sad</i></span><input type="range" min="0" max="100" value="30" data-m="audio"><output>0.30</output></label>
+          <label class="slider"><span>text <i>says neutral</i></span><input type="range" min="0" max="100" value="55" data-m="text"><output>0.55</output></label>
+          <label class="slider"><span>face <i>says happy</i></span><input type="range" min="0" max="100" value="85" data-m="video"><output>0.85</output></label>
+          <div class="bars" id="bars"></div>
+          <p class="demo__out">fused emotion → <b id="fused">happy</b></p>
+          <p class="demo__note">Toy numbers to show the idea: each model's confidence becomes its weight.</p>
         </div>
       </div>
     </section>
 
-    <!-- Work -->
-    <section class="section work" id="work">
-      <div class="container work__head">
-        <p class="eyebrow">(02) Selected work</p>
-        <h2 class="section-title split">Things I've <em>built</em></h2>
-      </div>
-      <div class="work__pin">
-        <div class="work__track">
-
-          <article class="project glow-card" data-cursor="View">
-            <div class="project__cover cover--ai" aria-hidden="true">
-              <svg class="cover__art parallax-art" viewBox="0 0 400 260"><g fill="none" stroke="currentColor" stroke-width="1.4">
-                <path class="wave" d="M0 130 C 40 60, 80 200, 120 130 S 200 60, 240 130 S 320 200, 400 130"/>
-                <path class="wave" opacity=".55" d="M0 150 C 50 100, 90 210, 140 150 S 230 90, 270 150 S 350 210, 400 150"/>
-                <path class="wave" opacity=".3" d="M0 110 C 30 40, 100 180, 150 110 S 220 40, 280 110 S 360 180, 400 110"/>
-                <circle cx="200" cy="130" r="54" opacity=".5"/><circle cx="200" cy="130" r="86" opacity=".25"/></g></svg>
-              <span class="cover__index">01</span>
-            </div>
-            <div class="project__body">
-              <div class="project__meta"><span>Research · AI</span><span>2025–26</span></div>
-              <h3 class="project__title">Emotion-Aware Conversational AI</h3>
-              <p class="project__desc">My final-year project. It listens to your voice, reads what you type and watches your face, works out how you're feeling, and replies to match. It became a published paper.</p>
-              <ul class="tags"><li>Python</li><li>DistilBERT</li><li>MFCC + MLP</li><li>HOG + SVM</li><li>LLM</li></ul>
-              <div class="project__links">
-                <a href="#research" class="u-link">Read the paper</a>
-                <a href="https://github.com/curiositycrafter/fyp2" target="_blank" rel="noopener noreferrer" class="u-link">Code ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project glow-card" data-cursor="Open">
-            <div class="project__cover cover--spendo" aria-hidden="true">
-              <svg class="cover__art parallax-art" viewBox="0 0 400 260"><g fill="currentColor">
-                <rect x="70" y="150" width="34" height="60" rx="6" opacity=".35"/><rect x="118" y="120" width="34" height="90" rx="6" opacity=".5"/>
-                <rect x="166" y="80" width="34" height="130" rx="6" opacity=".7"/><rect x="214" y="105" width="34" height="105" rx="6" opacity=".55"/>
-                <rect x="262" y="60" width="34" height="150" rx="6"/></g>
-                <text x="300" y="52" font-family="JetBrains Mono, monospace" font-size="18" fill="currentColor" opacity=".8">₹</text></svg>
-              <span class="cover__index">02</span>
-            </div>
-            <div class="project__body">
-              <div class="project__meta"><span>Product · with Aathishwar V</span><span>2026</span></div>
-              <h3 class="project__title">Spendo</h3>
-              <p class="project__desc">Built with my friend Aathishwar. We wanted an expense app where you just type "200 auto, 150 lunch" and you're done. It works offline, on the web and on Android.</p>
-              <ul class="tags"><li>PWA</li><li>React Native (Expo)</li><li>PostgreSQL</li><li>GitHub Actions</li></ul>
-              <div class="project__links"><a href="https://spendo.aathi.online" target="_blank" rel="noopener noreferrer" class="u-link">Live app ↗</a></div>
-            </div>
-          </article>
-
-          <article class="project glow-card" data-cursor="View">
-            <div class="project__cover cover--track8" aria-hidden="true">
-              <svg class="cover__art parallax-art" viewBox="0 0 400 260"><g fill="none" stroke="currentColor" stroke-linecap="round">
-                <circle cx="200" cy="130" r="80" stroke-width="10" opacity=".15"/>
-                <circle class="ring" cx="200" cy="130" r="80" stroke-width="10" stroke-dasharray="502" stroke-dashoffset="140" transform="rotate(-90 200 130)"/>
-                </g><text x="200" y="142" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="34" fill="currentColor">6h 12m</text></svg>
-              <span class="cover__index">03</span>
-            </div>
-            <div class="project__body">
-              <div class="project__meta"><span>Product · Web app</span><span>2026</span></div>
-              <h3 class="project__title">Track8</h3>
-              <p class="project__desc">I kept wondering how much of my 8-hour day I actually worked, so I built an app to find out. It tracks work, meetings and breaks, reminds you to step away, and exports to Excel.</p>
-              <ul class="tags"><li>Vanilla JS PWA</li><li>Express</li><li>PostgreSQL</li><li>Web Push</li></ul>
-              <div class="project__links"><a href="https://github.com/curiositycrafter/Track8" target="_blank" rel="noopener noreferrer" class="u-link">Code ↗</a></div>
-            </div>
-          </article>
-
-          <article class="project glow-card">
-            <div class="project__cover cover--vr" aria-hidden="true">
-              <svg class="cover__art parallax-art" viewBox="0 0 400 260"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
-                <path d="M200 60 L250 88 L200 116 L150 88 Z" fill="currentColor" fill-opacity=".25"/><path d="M150 88 L150 144 L200 172 L200 116 Z" fill="currentColor" fill-opacity=".12"/><path d="M250 88 L250 144 L200 172 L200 116 Z" fill="currentColor" fill-opacity=".4"/>
-                <path d="M260 130 L300 152 L260 174 L220 152 Z" opacity=".6"/><path d="M220 152 L220 196 L260 218 L260 174 Z" opacity=".6"/><path d="M300 152 L300 196 L260 218" opacity=".6"/>
-                <path d="M120 140 L150 156 L120 172 L90 156 Z" opacity=".45"/><path d="M90 156 L90 188 L120 204 L150 188 L150 156" opacity=".45"/></g></svg>
-              <span class="cover__index">04</span>
-            </div>
-            <div class="project__body">
-              <div class="project__meta"><span>VR · IEEE EMBS SBC, IIT Kharagpur</span><span>2025</span></div>
-              <h3 class="project__title">VR Puzzles for Autistic Children</h3>
-              <p class="project__desc">Puzzle games in VR for autistic kids, made with the IEEE EMBS team at IIT Kharagpur as part of their rehabilitation work.</p>
-              <ul class="tags"><li>Unity</li><li>C#</li><li>Blender</li><li>VR</li></ul>
-            </div>
-          </article>
-
-        </div>
-      </div>
-
-      <div class="container archive">
-        <p class="eyebrow">Archive</p>
-        <ul class="archive__list">
-          <li class="archive__row reveal"><span class="archive__name">Temple Management Website</span><span class="archive__what">Full-stack site for a temple, built at Sri Ethiraja Technologies</span><span class="archive__tech">PHP · MySQL · JS</span><span class="archive__year">2024</span></li>
-          <li class="archive__row reveal"><span class="archive__name">Dino Dash</span><span class="archive__what">Endless-runner game with its own game loop, sprites, collisions and sound</span><span class="archive__tech">Java Swing</span><span class="archive__year">2023</span></li>
-          <li class="archive__row reveal"><span class="archive__name">Ultracane</span><span class="archive__what">Walking cane with ultrasonic sensors that warns about obstacles</span><span class="archive__tech">Ultrasonic sensors</span><span class="archive__year">School</span></li>
-          <li class="archive__row reveal"><span class="archive__name">Travel AR</span><span class="archive__what">Augmented-reality tourism map concept</span><span class="archive__tech">AR</span><span class="archive__year">—</span></li>
-          <li class="archive__row reveal"><span class="archive__name">Blobinator</span><span class="archive__what">Eco-friendly edible water blob maker</span><span class="archive__tech">Sustainability</span><span class="archive__year">—</span></li>
-        </ul>
-      </div>
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="head"><span class="idx">03</span><h2>Experience</h2></div>
+      <ul class="xp">
+        <li><span class="xp__when">2026 —</span><span class="xp__what">AI/ML Intern</span><span class="xp__where">Coventus AI</span><span class="xp__note">fine-tuning and serving SLMs</span></li>
+        <li><span class="xp__when">2025</span><span class="xp__what">Game Developer</span><span class="xp__where">IEEE EMBS SBC, IIT Kharagpur</span><span class="xp__note">VR puzzle game in Unity</span></li>
+        <li><span class="xp__when">2024</span><span class="xp__what">Full-Stack Intern</span><span class="xp__where">Sri Ethiraja Technologies</span><span class="xp__note">temple website, PHP + MySQL</span></li>
+        <li><span class="xp__when">2022–26</span><span class="xp__what">B.E. Computer Science</span><span class="xp__where">Sri Ramakrishna Institute of Technology</span><span class="xp__note">CGPA 8.77</span></li>
+        <li><span class="xp__when">2024–25</span><span class="xp__what">BS Data Science (Foundation)</span><span class="xp__where">IIT Madras</span><span class="xp__note">CGPA 7.38</span></li>
+      </ul>
+      <p class="small">Stack: Python · vLLM · Qwen · SFT · RunPod · LangChain · DistilBERT · JavaScript · PostgreSQL · Unity</p>
     </section>
 
-    <!-- Research -->
-    <section class="section research" id="research">
-      <div class="container">
-        <p class="eyebrow">(03) Research</p>
-        <h2 class="research__title split">A Real-Time Multimodal Emotion-Aware Conversational AI System with Confidence-Weighted Fusion and Temporal Emotion Tracking</h2>
-        <p class="research__authors reveal"><strong>Vignesh V</strong>, Sanjay K J, Senthilkumar A, Jeevitha R · Dept. of CSE, Sri Ramakrishna Institute of Technology, Coimbatore</p>
-
-        <figure class="pipeline reveal" aria-label="System pipeline: audio, text and video emotion models feed confidence-weighted fusion, then a temporal emotion state, then the LLM response">
-          <svg viewBox="0 0 960 300" role="img">
-            <g class="pipeline__edges" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path class="edge" d="M210 60 C 300 60, 300 150, 390 150"/>
-              <path class="edge" d="M210 150 L 390 150"/>
-              <path class="edge" d="M210 240 C 300 240, 300 150, 390 150"/>
-              <path class="edge" d="M560 150 L 620 150"/>
-              <path class="edge" d="M790 150 L 830 150"/>
-            </g>
-            <g class="pipeline__nodes" font-family="Inter, sans-serif">
-              <g class="node"><rect x="20" y="32" width="190" height="56" rx="12"/><text x="40" y="57" class="n-title">Audio</text><text x="40" y="76" class="n-sub">MFCC → MLP</text></g>
-              <g class="node"><rect x="20" y="122" width="190" height="56" rx="12"/><text x="40" y="147" class="n-title">Text</text><text x="40" y="166" class="n-sub">DistilBERT + linear head</text></g>
-              <g class="node"><rect x="20" y="212" width="190" height="56" rx="12"/><text x="40" y="237" class="n-title">Video</text><text x="40" y="256" class="n-sub">HOG → linear SVM</text></g>
-              <g class="node node--accent"><rect x="390" y="112" width="170" height="76" rx="14"/><text x="410" y="142" class="n-title">Fusion</text><text x="410" y="164" class="n-sub">confidence-weighted</text></g>
-              <g class="node"><rect x="620" y="112" width="170" height="76" rx="14"/><text x="640" y="142" class="n-title">Temporal state</text><text x="640" y="164" class="n-sub">smooths across turns</text></g>
-              <g class="node node--accent"><rect x="830" y="112" width="110" height="76" rx="14"/><text x="850" y="142" class="n-title">LLM</text><text x="850" y="164" class="n-sub">reply</text></g>
-            </g>
-          </svg>
-        </figure>
-
-        <div class="research__grid">
-          <p class="reveal">One signal on its own gets it wrong a lot. A noisy room confuses the voice model, a one-word reply confuses the text model, and bad lighting confuses the face model. So the system runs all three and trusts whichever one is most confident at that moment.</p>
-          <p class="reveal">It also remembers how you felt over the last few turns, so one odd reading doesn't flip the mood. That emotion then shapes how the LLM talks back, all in real time while you're talking to it.</p>
-        </div>
-        <ul class="tags reveal"><li>Multimodal emotion recognition</li><li>Confidence-weighted fusion</li><li>Speech emotion recognition</li><li>Facial expression analysis</li><li>Emotion-aware dialogue</li></ul>
-        <a href="https://github.com/curiositycrafter/fyp2" target="_blank" rel="noopener noreferrer" class="btn btn--ghost magnetic research__cta"><span class="btn__fill"></span><span class="btn__label">View the code ↗</span></a>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="section experience" id="experience">
-      <div class="container exp__grid">
-        <div class="exp__head">
-          <p class="eyebrow">(04) Experience</p>
-          <h2 class="section-title split">Where I've <em>worked</em></h2>
-        </div>
-        <ol class="timeline">
-          <span class="timeline__line" aria-hidden="true"><span class="timeline__progress"></span></span>
-          <li class="tl-item reveal">
-            <div class="tl-item__when">Apr 2026 — Present</div>
-            <h3 class="tl-item__role">AI/ML Intern</h3>
-            <p class="tl-item__org">Coventus AI · Coimbatore</p>
-            <p class="tl-item__desc">Fine-tuning and serving LLMs.</p>
-          </li>
-          <li class="tl-item reveal">
-            <div class="tl-item__when">Aug — Nov 2025</div>
-            <h3 class="tl-item__role">Game Developer</h3>
-            <p class="tl-item__org">IEEE EMBS SBC, IIT Kharagpur · Remote</p>
-            <p class="tl-item__desc">Made a VR puzzle game for autistic kids in Unity and Blender.</p>
-          </li>
-          <li class="tl-item reveal">
-            <div class="tl-item__when">Jun — Jul 2024</div>
-            <h3 class="tl-item__role">Full-Stack Developer Intern</h3>
-            <p class="tl-item__org">Sri Ethiraja Technologies · Coimbatore</p>
-            <p class="tl-item__desc">Built a website for a temple with PHP and MySQL.</p>
-          </li>
-          <li class="tl-item reveal">
-            <div class="tl-item__when">2022 — 2026</div>
-            <h3 class="tl-item__role">B.E. Computer Science &amp; Engineering</h3>
-            <p class="tl-item__org">Sri Ramakrishna Institute of Technology</p>
-            <p class="tl-item__desc">CGPA 8.77. My final-year project turned into a paper.</p>
-          </li>
-          <li class="tl-item reveal">
-            <div class="tl-item__when">2024 — 2025</div>
-            <h3 class="tl-item__role">BS Data Science (Foundation)</h3>
-            <p class="tl-item__org">IIT Madras</p>
-            <p class="tl-item__desc">CGPA 7.38.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Services -->
-    <section class="section services" id="services">
-      <div class="container">
-        <p class="eyebrow">(05) Services</p>
-        <h2 class="section-title split">Work <em>with</em> me</h2>
-        <p class="services__lede reveal">If you run a gym, salon, restaurant or small shop, I can help. I'll make you a demo for free first, and you pay only if you like it.</p>
-        <div class="services__grid">
-          <article class="service glow-card reveal">
-            <span class="service__num">01</span>
-            <h3>A website that answers for you</h3>
-            <p>A clean site with your timings, prices and location, a WhatsApp button, and a chat assistant that replies to "what are your fees?" so you don't have to.</p>
-            <p class="service__price">from ₹2,500</p>
-          </article>
-          <article class="service glow-card reveal">
-            <span class="service__num">02</span>
-            <h3>Kill a boring task</h3>
-            <p>That Excel report you make every week, the bills, the reminders you keep forgetting. Tell me what it is and I'll automate it.</p>
-            <p class="service__price">price depends on the task</p>
-          </article>
-          <article class="service glow-card reveal">
-            <span class="service__num">03</span>
-            <h3>Your own private AI</h3>
-            <p>An AI model trained on your documents, running on your own server, so nothing gets sent to anyone else.</p>
-            <p class="service__price">let's talk</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
+    <!-- CONTACT -->
     <section class="section contact" id="contact">
-      <div class="container">
-        <p class="eyebrow">(06) Contact</p>
-        <h2 class="contact__title split">Got an idea? <em>Let's talk.</em></h2>
-        <p class="contact__note reveal">Email is the fastest way to reach me. I usually reply within a day.</p>
-        <div class="contact__row reveal">
-          <a href="mailto:vigneshvijayaanandan@gmail.com" class="contact__email u-link" data-cursor="Write">vigneshvijayaanandan@gmail.com</a>
-          <button class="btn btn--ghost btn--small magnetic copy-email" type="button" data-email="vigneshvijayaanandan@gmail.com"><span class="btn__fill"></span><span class="btn__label">Copy email</span></button>
-        </div>
-        <ul class="socials reveal">
-          <li><a href="https://www.linkedin.com/in/vigneshvijayaanandan" target="_blank" rel="noopener noreferrer" class="u-link">LinkedIn ↗</a></li>
-          <li><a href="https://github.com/curiositycrafter" target="_blank" rel="noopener noreferrer" class="u-link">GitHub ↗</a></li>
-          <li><a href="https://drive.google.com/file/d/1t4P6RNxN4cz7NKTBqEjPh11JtpCgZwnG/view" target="_blank" rel="noopener noreferrer" class="u-link">Résumé ↗</a></li>
-        </ul>
+      <div class="head"><span class="idx">04</span><h2>Say hi</h2></div>
+      <p class="contact__lead">Want to talk AI, a project, or just chess? Email works best.</p>
+      <div class="contact__row">
+        <a class="contact__mail" href="mailto:vigneshvijayaanandan@gmail.com">vigneshvijayaanandan@gmail.com</a>
+        <button class="copy" type="button" data-email="vigneshvijayaanandan@gmail.com">copy</button>
       </div>
+      <ul class="socials">
+        <li><a class="link" href="https://www.linkedin.com/in/vigneshvijayaanandan" target="_blank" rel="noopener noreferrer">linkedin ↗</a></li>
+        <li><a class="link" href="https://github.com/curiositycrafter" target="_blank" rel="noopener noreferrer">github ↗</a></li>
+        <li><a class="link" href="https://drive.google.com/file/d/1t4P6RNxN4cz7NKTBqEjPh11JtpCgZwnG/view" target="_blank" rel="noopener noreferrer">résumé ↗</a></li>
+      </ul>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer__row">
-      <span>© 2026 Vignesh Vijaya Anandan</span>
-      <span class="footer__time">Coimbatore · <span id="localTime">--:--</span> IST</span>
-      <a href="creative.html" class="u-link">See my old, messier site →</a>
-    </div>
+    <p class="footer__name" aria-hidden="true">Vignesh Vijaya Anandan</p>
+    <div class="footer__row"><span>© 2026</span><a class="link" href="creative.html">old site →</a><a class="link" href="#top">back to top ↑</a></div>
   </footer>
 
+  <div class="preview" aria-hidden="true"><div class="preview__card"></div></div>
   <div class="toast" role="status" aria-live="polite"></div>
-
-  <noscript><style>.loader,.cursor{display:none!important}.reveal,.line__inner,.split{opacity:1!important;transform:none!important}</style></noscript>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
   <script src="assets/js/main.js" defer></script>
-  <script type="module" src="assets/js/hero.js"></script>
 </body>
 </html>
