@@ -796,6 +796,11 @@
             opacity: 0;
         }
 
+        /* cards without a hover video keep their image */
+        .project-card:not(:has(.card-video)):hover .card-image {
+            opacity: 1;
+        }
+
         .card-overlay {
             position: absolute;
             inset: 0;
@@ -2029,8 +2034,6 @@
                     <div class="card-inner">
                         <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop"
                             loading="lazy" class="card-image">
-                        <video src="https://videos.pexels.com/video-files/8539613/8539613-uhd_2560_1440_25fps.mp4"
-                            class="card-video" muted loop playsinline preload="none"></video>
                         <div class="card-overlay">
                             <div class="card-content">
                                 <span class="tech-tag">AR / VR</span>
@@ -2046,8 +2049,6 @@
                     <div class="card-inner">
                         <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&auto=format&fit=crop"
                             loading="lazy" class="card-image">
-                        <video src="https://videos.pexels.com/video-files/4763914/4763914-uhd_2560_1440_24fps.mp4"
-                            class="card-video" muted loop playsinline preload="none"></video>
                         <div class="card-overlay">
                             <div class="card-content">
                                 <span class="tech-tag">SUSTAINABILITY</span>
@@ -2063,8 +2064,6 @@
                     <div class="card-inner">
                         <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?w=800&auto=format&fit=crop"
                             loading="lazy" class="card-image">
-                        <video src="https://videos.pexels.com/video-files/2600913/2600913-sd_640_360_30fps.mp4"
-                            class="card-video" muted loop playsinline preload="none"></video>
                         <div class="card-overlay">
                             <div class="card-content">
                                 <span class="tech-tag">GAME DEV</span>
